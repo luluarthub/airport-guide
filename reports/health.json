@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T18:30:37+08:00",
+  "checked_at": "2026-11-29T18:29:08+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -460,8 +460,8 @@
       "id": "provider:onesy",
       "url": "https://www.onesy1.cc/",
       "kind": "entry",
-      "status": "http_error",
-      "http_code": 502
+      "status": "reachable",
+      "http_code": 200
     },
     {
       "id": "provider:peiqian",
@@ -509,8 +509,8 @@
       "id": "provider:sockboom",
       "url": "https://sockboom.love/",
       "kind": "entry",
-      "status": "reachable",
-      "http_code": 200
+      "status": "unknown",
+      "error_type": "ValueError"
     },
     {
       "id": "provider:speedy",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "1d93abd89c9339602a607a1fd1a85274aa40286eb00e81829bae206a85f5cfa6",
+      "sha256": "c6749f8e3b2e4a1d90059af0eb7d8e217acdacb0fb4f1e38d205bf1d20cf1868",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "f97242571d939092601769c0c125210e0f45366df8cb018db6067e2d008191cd",
+      "sha256": "47b2b734bc943cd88a21d6649501a8ae80ec838b64924b0fc74c338b19bf38a2",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -722,10 +722,11 @@
     "provider:mojie: restricted",
     "provider:naiyun: unknown",
     "provider:nanmin: unknown",
-    "provider:onesy: http_error",
-    "provider:onesy: reachable → http_error",
+    "provider:onesy: http_error → reachable",
     "provider:shandiangou: unknown",
     "provider:shengfeng: unknown",
+    "provider:sockboom: reachable → unknown",
+    "provider:sockboom: unknown",
     "provider:suyun: restricted",
     "provider:synapse: unknown",
     "provider:tag: restricted",
@@ -771,5 +772,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "803b79f7933b6d07179d1ca711b69e454aba5343409c2b576bd8df079243d040"
+  "fingerprint": "8de77777f382c1daeab8d9fd902fe2b557aa95ae8a855546addf99da3ed3ca8a"
 }
