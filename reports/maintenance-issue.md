@@ -2,7 +2,7 @@
 
 # 入口与来源巡检
 
-最近运行：2026-11-29T18:29:08+08:00（北京时间）
+最近运行：2026-11-30T19:41:32+08:00（北京时间）
 
 检查位置：本机或 GitHub Actions 执行环境；不代表中国内地各运营商访问结果，也不代表节点可用性。403/429归类为访问限制，DNS/超时归类为未知，不自动认定跑路。首次运行只建立来源内容基线。
 
@@ -64,7 +64,7 @@
 | provider:liulian | entry | unknown | — |
 | provider:longmaoyun | entry | reachable | 200 |
 | provider:m78star | entry | reachable | 200 |
-| provider:maoxiong | entry | reachable | 200 |
+| provider:maoxiong | entry | restricted | 401 |
 | provider:mickey | entry | unknown | — |
 | provider:mojie | entry | restricted | 403 |
 | provider:naiyun | entry | unknown | — |
@@ -132,14 +132,14 @@
 - provider:kuailexingqiu: unknown
 - provider:kycloud: restricted
 - provider:liulian: unknown
+- provider:maoxiong: reachable → restricted
+- provider:maoxiong: restricted
 - provider:mickey: unknown
 - provider:mojie: restricted
 - provider:naiyun: unknown
 - provider:nanmin: unknown
-- provider:onesy: http_error → reachable
 - provider:shandiangou: unknown
 - provider:shengfeng: unknown
-- provider:sockboom: reachable → unknown
 - provider:sockboom: unknown
 - provider:suyun: restricted
 - provider:synapse: unknown
