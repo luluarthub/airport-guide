@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T19:41:32+08:00",
+  "checked_at": "2026-12-02T03:24:01+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -125,7 +125,7 @@
       "url": "https://affman.mellanox.fyi/",
       "kind": "entry",
       "status": "unknown",
-      "error_type": "URLError"
+      "error_type": "ValueError"
     },
     {
       "id": "provider:ciyy",
@@ -159,8 +159,8 @@
       "id": "provider:daxun",
       "url": "https://daxun.club/",
       "kind": "entry",
-      "status": "unknown",
-      "error_type": "gaierror"
+      "status": "reachable",
+      "http_code": 200
     },
     {
       "id": "provider:dengta",
@@ -173,8 +173,8 @@
       "id": "provider:doucat",
       "url": "https://doucat.top/index.php",
       "kind": "entry",
-      "status": "reachable",
-      "http_code": 200
+      "status": "unknown",
+      "error_type": "URLError"
     },
     {
       "id": "provider:edcloud",
@@ -362,8 +362,8 @@
       "id": "provider:lemao",
       "url": "https://a1.lemao888.top/",
       "kind": "entry",
-      "status": "reachable",
-      "http_code": 200
+      "status": "unknown",
+      "error_type": "URLError"
     },
     {
       "id": "provider:liangxin",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "5555df60d14821d30b795dbc716a960dd46ba99cc237ad4a7d0e3d9fe9d6bd55",
+      "sha256": "e4a241f9cadad7eb19d885f42a1b9332f63a00f50ae7490776d7892566d84d08",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "81a7bb5fc33da03d14d565d105879c59a4f361dea8dabd7f624313ee9e9661de",
+      "sha256": "f7ea44a7793e6b6f1b825a2f89d2a8f43c64d158c9b99aabce0538c68846690e",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -706,7 +706,9 @@
     "provider:ciyy: restricted",
     "provider:cocolink: unknown",
     "provider:daniu: unknown",
-    "provider:daxun: unknown",
+    "provider:daxun: unknown → reachable",
+    "provider:doucat: reachable → unknown",
+    "provider:doucat: unknown",
     "provider:free-airport: restricted",
     "provider:fwcloud: restricted",
     "provider:goutou: unknown",
@@ -717,8 +719,9 @@
     "provider:kelecloud: unknown",
     "provider:kuailexingqiu: unknown",
     "provider:kycloud: restricted",
+    "provider:lemao: reachable → unknown",
+    "provider:lemao: unknown",
     "provider:liulian: unknown",
-    "provider:maoxiong: reachable → restricted",
     "provider:maoxiong: restricted",
     "provider:mickey: unknown",
     "provider:mojie: restricted",
@@ -772,5 +775,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "80bdb86e893b40916f7910f289e18da46562a9d0acb6ed3e251629b5c5e908aa"
+  "fingerprint": "0d0745d80f818fdd3094c08b83615d32b87f0d629e9a257715d6bd63dead82e0"
 }
