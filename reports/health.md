@@ -1,6 +1,6 @@
 # 入口与来源巡检
 
-最近运行：2026-12-03T08:34:22+08:00（北京时间）
+最近运行：2026-12-04T11:14:42+08:00（北京时间）
 
 检查位置：本机或 GitHub Actions 执行环境；不代表中国内地各运营商访问结果，也不代表节点可用性。403/429归类为访问限制，DNS/超时归类为未知，不自动认定跑路。首次运行只建立来源内容基线。
 
@@ -69,12 +69,12 @@
 | provider:nanmin | entry | unknown | — |
 | provider:nfsq | entry | reachable | 200 |
 | provider:nianyun | entry | reachable | 200 |
-| provider:nyanss | entry | reachable | 200 |
+| provider:nyanss | entry | unknown | — |
 | provider:ofonet | entry | reachable | 200 |
 | provider:onesy | entry | reachable | 200 |
 | provider:peiqian | entry | reachable | 200 |
-| provider:proxyvip | entry | reachable | 200 |
-| provider:qlgq | entry | reachable | 200 |
+| provider:proxyvip | entry | restricted | 403 |
+| provider:qlgq | entry | restricted | 403 |
 | provider:shandiangou | entry | unknown | — |
 | provider:shanhai | entry | reachable | 200 |
 | provider:shengfeng | entry | unknown | — |
@@ -118,9 +118,7 @@
 - provider:ciyy: restricted
 - provider:cocolink: unknown
 - provider:daniu: unknown
-- provider:daxun: reachable → unknown
 - provider:daxun: unknown
-- provider:doucat: unknown → reachable
 - provider:free-airport: restricted
 - provider:fwcloud: restricted
 - provider:goutou: unknown
@@ -131,13 +129,18 @@
 - provider:kelecloud: unknown
 - provider:kuailexingqiu: unknown
 - provider:kycloud: restricted
-- provider:lemao: unknown → reachable
 - provider:liulian: unknown
 - provider:maoxiong: restricted
 - provider:mickey: unknown
 - provider:mojie: restricted
 - provider:naiyun: unknown
 - provider:nanmin: unknown
+- provider:nyanss: reachable → unknown
+- provider:nyanss: unknown
+- provider:proxyvip: reachable → restricted
+- provider:proxyvip: restricted
+- provider:qlgq: reachable → restricted
+- provider:qlgq: restricted
 - provider:shandiangou: unknown
 - provider:shengfeng: unknown
 - provider:sockboom: unknown
