@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T18:27:21+08:00",
+  "checked_at": "2026-12-07T19:38:44+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -125,7 +125,7 @@
       "url": "https://affman.mellanox.fyi/",
       "kind": "entry",
       "status": "unknown",
-      "error_type": "ValueError"
+      "error_type": "URLError"
     },
     {
       "id": "provider:ciyy",
@@ -153,7 +153,7 @@
       "url": "https://daniu.e300daniu.top/",
       "kind": "entry",
       "status": "unknown",
-      "error_type": "gaierror"
+      "error_type": "URLError"
     },
     {
       "id": "provider:daxun",
@@ -166,8 +166,8 @@
       "id": "provider:dengta",
       "url": "https://www.dengta12.com/reg",
       "kind": "entry",
-      "status": "reachable",
-      "http_code": 200
+      "status": "restricted",
+      "http_code": 403
     },
     {
       "id": "provider:doucat",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "03cf43091c5147780010648615e1f07a4a51abb76263a0ba6a9ac8feadbf8832",
+      "sha256": "793f0e54fce0a02f1e2ef3010aabdd9bd4dd717e0c1e1412e2d40bed39d187ce",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "01be03b7dd4e0c767614ac995369918187efe805f86d00a11c6371733065b9d2",
+      "sha256": "7fd8e498f6fb66d3b7033ebe449bc9efb92052c10bfff971555e76d95488fc77",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -706,6 +706,8 @@
     "provider:ciyy: restricted",
     "provider:cocolink: unknown",
     "provider:daniu: unknown",
+    "provider:dengta: reachable → restricted",
+    "provider:dengta: restricted",
     "provider:free-airport: restricted",
     "provider:fwcloud: restricted",
     "provider:goutou: unknown",
@@ -727,7 +729,6 @@
     "provider:qlgq: restricted",
     "provider:shandiangou: unknown",
     "provider:shengfeng: unknown",
-    "provider:sockboom: reachable → unknown",
     "provider:sockboom: unknown",
     "provider:suyun: restricted",
     "provider:synapse: unknown",
@@ -774,5 +775,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "ac48ec854453a30d752a1574e831e4bc940b24cdcb4f9dce5e52a52e9ecf351d"
+  "fingerprint": "6d0e339f50c9b116b9e2908ac8927ee41434fbe0dc9d3c4ca8a46cc6bf9e3b67"
 }
