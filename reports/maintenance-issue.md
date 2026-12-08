@@ -2,7 +2,7 @@
 
 # 入口与来源巡检
 
-最近运行：2026-12-07T19:38:44+08:00（北京时间）
+最近运行：2026-12-08T21:18:37+08:00（北京时间）
 
 检查位置：本机或 GitHub Actions 执行环境；不代表中国内地各运营商访问结果，也不代表节点可用性。403/429归类为访问限制，DNS/超时归类为未知，不自动认定跑路。首次运行只建立来源内容基线。
 
@@ -71,7 +71,7 @@
 | provider:nanmin | entry | unknown | — |
 | provider:nfsq | entry | reachable | 200 |
 | provider:nianyun | entry | reachable | 200 |
-| provider:nyanss | entry | restricted | 403 |
+| provider:nyanss | entry | unknown | — |
 | provider:ofonet | entry | reachable | 200 |
 | provider:onesy | entry | reachable | 200 |
 | provider:peiqian | entry | reachable | 200 |
@@ -91,13 +91,13 @@
 | provider:tutuyun | entry | reachable | 200 |
 | provider:wandayun | entry | reachable | 200 |
 | provider:wgetcloud | entry | unknown | — |
-| provider:xqc | entry | reachable | 200 |
+| provider:xqc | entry | unknown | — |
 | provider:yifen | entry | restricted | 403 |
 | provider:yiyuan | entry | restricted | 403 |
 | provider:youtu | entry | reachable | 200 |
 | provider:yuyan | entry | reachable | 200 |
 | provider:yylx | entry | reachable | 200 |
-| provider:zongheng | entry | unknown | — |
+| provider:zongheng | entry | restricted | 403 |
 | provider:zongyunti | entry | reachable | 200 |
 | source:hwanz-paid | source | reachable | 200 |
 | source:panda | source | reachable | 200 |
@@ -120,7 +120,6 @@
 - provider:ciyy: restricted
 - provider:cocolink: unknown
 - provider:daniu: unknown
-- provider:dengta: reachable → restricted
 - provider:dengta: restricted
 - provider:free-airport: restricted
 - provider:fwcloud: restricted
@@ -138,7 +137,8 @@
 - provider:mojie: restricted
 - provider:naiyun: unknown
 - provider:nanmin: unknown
-- provider:nyanss: restricted
+- provider:nyanss: restricted → unknown
+- provider:nyanss: unknown
 - provider:proxyvip: restricted
 - provider:qlgq: restricted
 - provider:shandiangou: unknown
@@ -149,9 +149,12 @@
 - provider:tag: restricted
 - provider:tly: unknown
 - provider:wgetcloud: unknown
+- provider:xqc: reachable → unknown
+- provider:xqc: unknown
 - provider:yifen: restricted
 - provider:yiyuan: restricted
-- provider:zongheng: unknown
+- provider:zongheng: restricted
+- provider:zongheng: unknown → restricted
 - source:hwanz-paid: 来源正文变化，需复核
 - source:jms-official: 来源正文变化，需复核
 - source:panda: 来源正文变化，需复核

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T19:38:44+08:00",
+  "checked_at": "2026-12-08T21:18:37+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -258,7 +258,7 @@
       "url": "https://lksi.xyz/",
       "kind": "entry",
       "status": "unknown",
-      "error_type": "URLError"
+      "error_type": "gaierror"
     },
     {
       "id": "provider:haita",
@@ -446,8 +446,8 @@
       "id": "provider:nyanss",
       "url": "https://billing.nyanss001.top/",
       "kind": "entry",
-      "status": "restricted",
-      "http_code": 403
+      "status": "unknown",
+      "error_type": "TimeoutError"
     },
     {
       "id": "provider:ofonet",
@@ -586,8 +586,8 @@
       "id": "provider:xqc",
       "url": "https://xqc.best/",
       "kind": "entry",
-      "status": "reachable",
-      "http_code": 200
+      "status": "unknown",
+      "error_type": "gaierror"
     },
     {
       "id": "provider:yifen",
@@ -628,8 +628,8 @@
       "id": "provider:zongheng",
       "url": "https://www.okvpn.cc/",
       "kind": "entry",
-      "status": "unknown",
-      "error_type": "TimeoutError"
+      "status": "restricted",
+      "http_code": 403
     },
     {
       "id": "provider:zongyunti",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "793f0e54fce0a02f1e2ef3010aabdd9bd4dd717e0c1e1412e2d40bed39d187ce",
+      "sha256": "fe836ded599b83b4849a0bd5b0e529dfb34f30a95fdd5eb8379ad628af753867",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "7fd8e498f6fb66d3b7033ebe449bc9efb92052c10bfff971555e76d95488fc77",
+      "sha256": "29df88e38a22f09ff3b1acc79fd9f795155eccca09902abcd9f76d1ca75bc07f",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -706,7 +706,6 @@
     "provider:ciyy: restricted",
     "provider:cocolink: unknown",
     "provider:daniu: unknown",
-    "provider:dengta: reachable → restricted",
     "provider:dengta: restricted",
     "provider:free-airport: restricted",
     "provider:fwcloud: restricted",
@@ -724,7 +723,8 @@
     "provider:mojie: restricted",
     "provider:naiyun: unknown",
     "provider:nanmin: unknown",
-    "provider:nyanss: restricted",
+    "provider:nyanss: restricted → unknown",
+    "provider:nyanss: unknown",
     "provider:proxyvip: restricted",
     "provider:qlgq: restricted",
     "provider:shandiangou: unknown",
@@ -735,9 +735,12 @@
     "provider:tag: restricted",
     "provider:tly: unknown",
     "provider:wgetcloud: unknown",
+    "provider:xqc: reachable → unknown",
+    "provider:xqc: unknown",
     "provider:yifen: restricted",
     "provider:yiyuan: restricted",
-    "provider:zongheng: unknown",
+    "provider:zongheng: restricted",
+    "provider:zongheng: unknown → restricted",
     "source:hwanz-paid: 来源正文变化，需复核",
     "source:jms-official: 来源正文变化，需复核",
     "source:panda: 来源正文变化，需复核"
@@ -775,5 +778,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "6d0e339f50c9b116b9e2908ac8927ee41434fbe0dc9d3c4ca8a46cc6bf9e3b67"
+  "fingerprint": "d22aeb9be07a954fb2f45bd8e496b7a0ad5c7e724365c2c48581b19c07b18433"
 }
