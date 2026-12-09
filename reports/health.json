@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T21:18:37+08:00",
+  "checked_at": "2026-12-09T22:56:22+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -446,8 +446,8 @@
       "id": "provider:nyanss",
       "url": "https://billing.nyanss001.top/",
       "kind": "entry",
-      "status": "unknown",
-      "error_type": "TimeoutError"
+      "status": "restricted",
+      "http_code": 403
     },
     {
       "id": "provider:ofonet",
@@ -628,8 +628,8 @@
       "id": "provider:zongheng",
       "url": "https://www.okvpn.cc/",
       "kind": "entry",
-      "status": "restricted",
-      "http_code": 403
+      "status": "reachable",
+      "http_code": 200
     },
     {
       "id": "provider:zongyunti",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "fe836ded599b83b4849a0bd5b0e529dfb34f30a95fdd5eb8379ad628af753867",
+      "sha256": "d6aa743975f03cf7462c5d855d3802aed9024396f76a1283b6d1b5e8217b391b",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "29df88e38a22f09ff3b1acc79fd9f795155eccca09902abcd9f76d1ca75bc07f",
+      "sha256": "ac0564ff322a156e22790a9a15001706e565d792bcae6c6d205b538cc257202b",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -723,8 +723,8 @@
     "provider:mojie: restricted",
     "provider:naiyun: unknown",
     "provider:nanmin: unknown",
-    "provider:nyanss: restricted → unknown",
-    "provider:nyanss: unknown",
+    "provider:nyanss: restricted",
+    "provider:nyanss: unknown → restricted",
     "provider:proxyvip: restricted",
     "provider:qlgq: restricted",
     "provider:shandiangou: unknown",
@@ -735,12 +735,10 @@
     "provider:tag: restricted",
     "provider:tly: unknown",
     "provider:wgetcloud: unknown",
-    "provider:xqc: reachable → unknown",
     "provider:xqc: unknown",
     "provider:yifen: restricted",
     "provider:yiyuan: restricted",
-    "provider:zongheng: restricted",
-    "provider:zongheng: unknown → restricted",
+    "provider:zongheng: restricted → reachable",
     "source:hwanz-paid: 来源正文变化，需复核",
     "source:jms-official: 来源正文变化，需复核",
     "source:panda: 来源正文变化，需复核"
@@ -778,5 +776,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "d22aeb9be07a954fb2f45bd8e496b7a0ad5c7e724365c2c48581b19c07b18433"
+  "fingerprint": "a3a50b90db34154e6c9da9cf8dc24a7d2a4a35dae957437af1f2756643dfb479"
 }
