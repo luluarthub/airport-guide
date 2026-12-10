@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T22:56:22+08:00",
+  "checked_at": "2026-12-11T00:54:38+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "d6aa743975f03cf7462c5d855d3802aed9024396f76a1283b6d1b5e8217b391b",
+      "sha256": "0b17d252ab44d3a8d05a0109b5301405d6a59f68660f25a1a845dddfb69f2c38",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "ac0564ff322a156e22790a9a15001706e565d792bcae6c6d205b538cc257202b",
+      "sha256": "64d5de9b9b7a0d17f3544e11583b1c9762afabaf939c29fa32557b377f8e20e5",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -724,7 +724,6 @@
     "provider:naiyun: unknown",
     "provider:nanmin: unknown",
     "provider:nyanss: restricted",
-    "provider:nyanss: unknown → restricted",
     "provider:proxyvip: restricted",
     "provider:qlgq: restricted",
     "provider:shandiangou: unknown",
@@ -738,7 +737,6 @@
     "provider:xqc: unknown",
     "provider:yifen: restricted",
     "provider:yiyuan: restricted",
-    "provider:zongheng: restricted → reachable",
     "source:hwanz-paid: 来源正文变化，需复核",
     "source:jms-official: 来源正文变化，需复核",
     "source:panda: 来源正文变化，需复核"
@@ -776,5 +774,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "a3a50b90db34154e6c9da9cf8dc24a7d2a4a35dae957437af1f2756643dfb479"
+  "fingerprint": "05799baa98e7b48272474ce0012d304b57b211011806a90b5ff42cf5ebecfe28"
 }

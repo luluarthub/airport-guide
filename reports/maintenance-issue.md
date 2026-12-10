@@ -2,7 +2,7 @@
 
 # 入口与来源巡检
 
-最近运行：2026-12-09T22:56:22+08:00（北京时间）
+最近运行：2026-12-11T00:54:38+08:00（北京时间）
 
 检查位置：本机或 GitHub Actions 执行环境；不代表中国内地各运营商访问结果，也不代表节点可用性。403/429归类为访问限制，DNS/超时归类为未知，不自动认定跑路。首次运行只建立来源内容基线。
 
@@ -138,7 +138,6 @@
 - provider:naiyun: unknown
 - provider:nanmin: unknown
 - provider:nyanss: restricted
-- provider:nyanss: unknown → restricted
 - provider:proxyvip: restricted
 - provider:qlgq: restricted
 - provider:shandiangou: unknown
@@ -152,7 +151,6 @@
 - provider:xqc: unknown
 - provider:yifen: restricted
 - provider:yiyuan: restricted
-- provider:zongheng: restricted → reachable
 - source:hwanz-paid: 来源正文变化，需复核
 - source:jms-official: 来源正文变化，需复核
 - source:panda: 来源正文变化，需复核
