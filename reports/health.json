@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T02:15:34+08:00",
+  "checked_at": "2026-12-13T00:56:55+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -495,8 +495,8 @@
       "id": "provider:shanhai",
       "url": "https://shanhai.me",
       "kind": "entry",
-      "status": "reachable",
-      "http_code": 200
+      "status": "http_error",
+      "http_code": 503
     },
     {
       "id": "provider:shengfeng",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "db8daa7ecfde957e519345264c36e94cd18f9a5cbf65b98d6ffc30b513a7c90e",
+      "sha256": "deea9fa34b59a97c7f13d5949cd9d5af90ad0a026d4e446add00e7c9bffa70f4",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "180bdf1058b1a2091319d05ee12776327477437a5b4b576de0346975deb4233b",
+      "sha256": "5d0cd628a80fe265c5a3c143958d1f550be9520ab385bb10c836e61b5c484595",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -727,6 +727,8 @@
     "provider:proxyvip: restricted",
     "provider:qlgq: restricted",
     "provider:shandiangou: unknown",
+    "provider:shanhai: http_error",
+    "provider:shanhai: reachable → http_error",
     "provider:shengfeng: unknown",
     "provider:sockboom: unknown",
     "provider:suyun: restricted",
@@ -774,5 +776,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "05799baa98e7b48272474ce0012d304b57b211011806a90b5ff42cf5ebecfe28"
+  "fingerprint": "5f314b8acf0a6233163e51b941dbae61cc9768aac27f56bce788307f8d24bee4"
 }
