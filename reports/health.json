@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T00:03:35+08:00",
+  "checked_at": "2026-12-15T01:30:54+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -488,8 +488,8 @@
       "id": "provider:shandiangou",
       "url": "https://shandiandog.com/",
       "kind": "entry",
-      "status": "unknown",
-      "error_type": "URLError"
+      "status": "http_error",
+      "http_code": 503
     },
     {
       "id": "provider:shanhai",
@@ -509,8 +509,8 @@
       "id": "provider:sockboom",
       "url": "https://sockboom.love/",
       "kind": "entry",
-      "status": "reachable",
-      "http_code": 200
+      "status": "unknown",
+      "error_type": "ValueError"
     },
     {
       "id": "provider:speedy",
@@ -644,7 +644,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "41de2f721e68136fe5f2455d37940b2395894815ed765bccbf5f271e2091dfef",
+      "sha256": "b7e48022fd2b81142bf413d181682e4d9b5385ff0805c56934f9a00a3887a8b1",
       "baseline_sha256": "b6f116c75a9d6dcc00e9425effb609f081bb49561ff61ce26eabe6e7a7fc173d"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "582a2e21a451633c2ebfd0ad57c0bf5c6ad505d64f0a714b6ae4f4751083369b",
+      "sha256": "6d20410769cfd9ef68932d29627d86d9defeca6693ecd61317104b5ca1b2e782",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -712,7 +712,6 @@
     "provider:goutou: unknown",
     "provider:inets: restricted",
     "provider:jetfast: unknown",
-    "provider:jifeng: unknown → reachable",
     "provider:jike: unknown",
     "provider:kelecloud: unknown",
     "provider:kuailexingqiu: unknown",
@@ -726,10 +725,12 @@
     "provider:nyanss: restricted",
     "provider:proxyvip: restricted",
     "provider:qlgq: restricted",
-    "provider:shandiangou: unknown",
+    "provider:shandiangou: http_error",
+    "provider:shandiangou: unknown → http_error",
     "provider:shanhai: http_error",
     "provider:shengfeng: unknown",
-    "provider:sockboom: unknown → reachable",
+    "provider:sockboom: reachable → unknown",
+    "provider:sockboom: unknown",
     "provider:suyun: restricted",
     "provider:synapse: unknown",
     "provider:tag: restricted",
@@ -775,5 +776,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "1519d7bf127b7a75dae1eacbc17f18b4caf5f7800b803289f0d23d83f69959c2"
+  "fingerprint": "d7a1c3941754baead264eeec3281946e165ee73b9f4734609af019327097a672"
 }

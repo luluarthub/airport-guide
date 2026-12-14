@@ -2,7 +2,7 @@
 
 # 入口与来源巡检
 
-最近运行：2026-12-14T00:03:35+08:00（北京时间）
+最近运行：2026-12-15T01:30:54+08:00（北京时间）
 
 检查位置：本机或 GitHub Actions 执行环境；不代表中国内地各运营商访问结果，也不代表节点可用性。403/429归类为访问限制，DNS/超时归类为未知，不自动认定跑路。首次运行只建立来源内容基线。
 
@@ -77,10 +77,10 @@
 | provider:peiqian | entry | reachable | 200 |
 | provider:proxyvip | entry | restricted | 403 |
 | provider:qlgq | entry | restricted | 403 |
-| provider:shandiangou | entry | unknown | — |
+| provider:shandiangou | entry | http_error | 503 |
 | provider:shanhai | entry | http_error | 503 |
 | provider:shengfeng | entry | unknown | — |
-| provider:sockboom | entry | reachable | 200 |
+| provider:sockboom | entry | unknown | — |
 | provider:speedy | entry | reachable | 200 |
 | provider:ssrsub | entry | reachable | 200 |
 | provider:suyun | entry | restricted | 403 |
@@ -126,7 +126,6 @@
 - provider:goutou: unknown
 - provider:inets: restricted
 - provider:jetfast: unknown
-- provider:jifeng: unknown → reachable
 - provider:jike: unknown
 - provider:kelecloud: unknown
 - provider:kuailexingqiu: unknown
@@ -140,10 +139,12 @@
 - provider:nyanss: restricted
 - provider:proxyvip: restricted
 - provider:qlgq: restricted
-- provider:shandiangou: unknown
+- provider:shandiangou: http_error
+- provider:shandiangou: unknown → http_error
 - provider:shanhai: http_error
 - provider:shengfeng: unknown
-- provider:sockboom: unknown → reachable
+- provider:sockboom: reachable → unknown
+- provider:sockboom: unknown
 - provider:suyun: restricted
 - provider:synapse: unknown
 - provider:tag: restricted
