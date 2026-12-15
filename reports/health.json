@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T01:30:54+08:00",
+  "checked_at": "2026-12-16T05:44:35+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -488,8 +488,8 @@
       "id": "provider:shandiangou",
       "url": "https://shandiandog.com/",
       "kind": "entry",
-      "status": "http_error",
-      "http_code": 503
+      "status": "unknown",
+      "error_type": "URLError"
     },
     {
       "id": "provider:shanhai",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "db3e121cbbfa99b8780a4ac83b1083c668dbc89eaf8873c5301e68948a9f92d1",
+      "sha256": "5f41756709ecd9f9a99270b59ae3b5abc550716687522eeca746d54f235d36d2",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "6d20410769cfd9ef68932d29627d86d9defeca6693ecd61317104b5ca1b2e782",
+      "sha256": "665f43e48ecb48d0bed0407775464cf94ae20ef70efa3307d1a5d051dc38bce0",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -725,11 +725,10 @@
     "provider:nyanss: restricted",
     "provider:proxyvip: restricted",
     "provider:qlgq: restricted",
-    "provider:shandiangou: http_error",
-    "provider:shandiangou: unknown → http_error",
+    "provider:shandiangou: http_error → unknown",
+    "provider:shandiangou: unknown",
     "provider:shanhai: http_error",
     "provider:shengfeng: unknown",
-    "provider:sockboom: reachable → unknown",
     "provider:sockboom: unknown",
     "provider:suyun: restricted",
     "provider:synapse: unknown",
@@ -776,5 +775,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "d7a1c3941754baead264eeec3281946e165ee73b9f4734609af019327097a672"
+  "fingerprint": "35f4a8e3d89c43e012c3029fc95f24d531e518146e2882dfdae50ad1b64620a8"
 }
