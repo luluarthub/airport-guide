@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T05:44:35+08:00",
+  "checked_at": "2026-12-16T21:30:12+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -446,8 +446,8 @@
       "id": "provider:nyanss",
       "url": "https://billing.nyanss001.top/",
       "kind": "entry",
-      "status": "restricted",
-      "http_code": 403
+      "status": "http_error",
+      "http_code": 520
     },
     {
       "id": "provider:ofonet",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "5f41756709ecd9f9a99270b59ae3b5abc550716687522eeca746d54f235d36d2",
+      "sha256": "825bf17fcbb192466d31427282266de46cb033e00c244112168b80f889102969",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "665f43e48ecb48d0bed0407775464cf94ae20ef70efa3307d1a5d051dc38bce0",
+      "sha256": "0e375da04c6824221e7d870fc3164f99749e3f72b4828fa7558575004a4bc706",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -722,10 +722,10 @@
     "provider:mojie: restricted",
     "provider:naiyun: unknown",
     "provider:nanmin: unknown",
-    "provider:nyanss: restricted",
+    "provider:nyanss: http_error",
+    "provider:nyanss: restricted → http_error",
     "provider:proxyvip: restricted",
     "provider:qlgq: restricted",
-    "provider:shandiangou: http_error → unknown",
     "provider:shandiangou: unknown",
     "provider:shanhai: http_error",
     "provider:shengfeng: unknown",
@@ -775,5 +775,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "35f4a8e3d89c43e012c3029fc95f24d531e518146e2882dfdae50ad1b64620a8"
+  "fingerprint": "41c9c254fc9b3ae273511bb13fe1951745e8673bced75b2da0bd116abbf34b97"
 }

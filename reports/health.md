@@ -1,6 +1,6 @@
 # 入口与来源巡检
 
-最近运行：2026-12-16T05:44:35+08:00（北京时间）
+最近运行：2026-12-16T21:30:12+08:00（北京时间）
 
 检查位置：本机或 GitHub Actions 执行环境；不代表中国内地各运营商访问结果，也不代表节点可用性。403/429归类为访问限制，DNS/超时归类为未知，不自动认定跑路。首次运行只建立来源内容基线。
 
@@ -69,7 +69,7 @@
 | provider:nanmin | entry | unknown | — |
 | provider:nfsq | entry | reachable | 200 |
 | provider:nianyun | entry | reachable | 200 |
-| provider:nyanss | entry | restricted | 403 |
+| provider:nyanss | entry | http_error | 520 |
 | provider:ofonet | entry | reachable | 200 |
 | provider:onesy | entry | reachable | 200 |
 | provider:peiqian | entry | reachable | 200 |
@@ -134,10 +134,10 @@
 - provider:mojie: restricted
 - provider:naiyun: unknown
 - provider:nanmin: unknown
-- provider:nyanss: restricted
+- provider:nyanss: http_error
+- provider:nyanss: restricted → http_error
 - provider:proxyvip: restricted
 - provider:qlgq: restricted
-- provider:shandiangou: http_error → unknown
 - provider:shandiangou: unknown
 - provider:shanhai: http_error
 - provider:shengfeng: unknown
