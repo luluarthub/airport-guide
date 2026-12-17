@@ -2,7 +2,7 @@
 
 # 入口与来源巡检
 
-最近运行：2026-12-16T21:30:12+08:00（北京时间）
+最近运行：2026-12-17T16:29:51+08:00（北京时间）
 
 检查位置：本机或 GitHub Actions 执行环境；不代表中国内地各运营商访问结果，也不代表节点可用性。403/429归类为访问限制，DNS/超时归类为未知，不自动认定跑路。首次运行只建立来源内容基线。
 
@@ -68,22 +68,22 @@
 | provider:mickey | entry | unknown | — |
 | provider:mojie | entry | restricted | 403 |
 | provider:naiyun | entry | unknown | — |
-| provider:nanmin | entry | unknown | — |
+| provider:nanmin | entry | reachable | 200 |
 | provider:nfsq | entry | reachable | 200 |
 | provider:nianyun | entry | reachable | 200 |
-| provider:nyanss | entry | http_error | 520 |
+| provider:nyanss | entry | restricted | 403 |
 | provider:ofonet | entry | reachable | 200 |
 | provider:onesy | entry | reachable | 200 |
 | provider:peiqian | entry | reachable | 200 |
 | provider:proxyvip | entry | restricted | 403 |
 | provider:qlgq | entry | restricted | 403 |
-| provider:shandiangou | entry | unknown | — |
+| provider:shandiangou | entry | reachable | 200 |
 | provider:shanhai | entry | http_error | 503 |
 | provider:shengfeng | entry | unknown | — |
 | provider:sockboom | entry | unknown | — |
 | provider:speedy | entry | reachable | 200 |
 | provider:ssrsub | entry | reachable | 200 |
-| provider:suyun | entry | restricted | 403 |
+| provider:suyun | entry | reachable | 200 |
 | provider:synapse | entry | unknown | — |
 | provider:tag | entry | restricted | 403 |
 | provider:taishan | entry | reachable | 200 |
@@ -135,16 +135,16 @@
 - provider:mickey: unknown
 - provider:mojie: restricted
 - provider:naiyun: unknown
-- provider:nanmin: unknown
-- provider:nyanss: http_error
-- provider:nyanss: restricted → http_error
+- provider:nanmin: unknown → reachable
+- provider:nyanss: http_error → restricted
+- provider:nyanss: restricted
 - provider:proxyvip: restricted
 - provider:qlgq: restricted
-- provider:shandiangou: unknown
+- provider:shandiangou: unknown → reachable
 - provider:shanhai: http_error
 - provider:shengfeng: unknown
 - provider:sockboom: unknown
-- provider:suyun: restricted
+- provider:suyun: restricted → reachable
 - provider:synapse: unknown
 - provider:tag: restricted
 - provider:tly: unknown
