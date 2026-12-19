@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T16:21:02+08:00",
+  "checked_at": "2026-12-19T15:57:54+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -153,7 +153,7 @@
       "url": "https://daniu.e300daniu.top/",
       "kind": "entry",
       "status": "unknown",
-      "error_type": "URLError"
+      "error_type": "gaierror"
     },
     {
       "id": "provider:daxun",
@@ -509,8 +509,8 @@
       "id": "provider:sockboom",
       "url": "https://sockboom.love/",
       "kind": "entry",
-      "status": "unknown",
-      "error_type": "ValueError"
+      "status": "reachable",
+      "http_code": 200
     },
     {
       "id": "provider:speedy",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "62ac85d6e98ed0f67d065325eac0727bf3c9410d040cae80a97e42d951000f7e",
+      "sha256": "2595dfe79113ad12063fea6eddfed6704a109d9d89cb55e3c388c8994e6ef1c0",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "8c9f03d49cf944099ae920e38c1e96074a791034ba25104c3dbca0caa487c9e0",
+      "sha256": "900f565cca79f7349aadf8ea2f09bc1f3fc8f39674b0771e0dc559424937de5f",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -726,7 +726,7 @@
     "provider:qlgq: restricted",
     "provider:shanhai: http_error",
     "provider:shengfeng: unknown",
-    "provider:sockboom: unknown",
+    "provider:sockboom: unknown → reachable",
     "provider:synapse: unknown",
     "provider:tag: restricted",
     "provider:tly: unknown",
@@ -771,5 +771,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "bce771e3ce7b7a2f09d585e9dfd13f35e631bd845f35e67c2be380d37fc4a969"
+  "fingerprint": "7b545fd16cf46bd724c757be20f38fe5f58f1d4bd4505969496766c8d07b5519"
 }
