@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T15:57:54+08:00",
+  "checked_at": "2026-12-20T16:14:58+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -425,8 +425,8 @@
       "id": "provider:nanmin",
       "url": "https://nanmin.xyz/",
       "kind": "entry",
-      "status": "reachable",
-      "http_code": 200
+      "status": "unknown",
+      "error_type": "gaierror"
     },
     {
       "id": "provider:nfsq",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "2595dfe79113ad12063fea6eddfed6704a109d9d89cb55e3c388c8994e6ef1c0",
+      "sha256": "08cb0f61a580e693ec23c099b01f9064cf1f86f522339afee1af956cb7567600",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "900f565cca79f7349aadf8ea2f09bc1f3fc8f39674b0771e0dc559424937de5f",
+      "sha256": "4fbe605e62311de4c12c66e96b8af143cde80a791df1e60d4491d2852b2d08f3",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -721,12 +721,13 @@
     "provider:mickey: unknown",
     "provider:mojie: restricted",
     "provider:naiyun: unknown",
+    "provider:nanmin: reachable → unknown",
+    "provider:nanmin: unknown",
     "provider:nyanss: restricted",
     "provider:proxyvip: restricted",
     "provider:qlgq: restricted",
     "provider:shanhai: http_error",
     "provider:shengfeng: unknown",
-    "provider:sockboom: unknown → reachable",
     "provider:synapse: unknown",
     "provider:tag: restricted",
     "provider:tly: unknown",
@@ -771,5 +772,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "7b545fd16cf46bd724c757be20f38fe5f58f1d4bd4505969496766c8d07b5519"
+  "fingerprint": "de6b4ce14c9755075215e993bc77f5f0ba15f212f112be99df7434c204f13556"
 }
