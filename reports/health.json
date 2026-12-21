@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T16:14:58+08:00",
+  "checked_at": "2026-12-21T16:59:26+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -509,8 +509,8 @@
       "id": "provider:sockboom",
       "url": "https://sockboom.love/",
       "kind": "entry",
-      "status": "reachable",
-      "http_code": 200
+      "status": "unknown",
+      "error_type": "ValueError"
     },
     {
       "id": "provider:speedy",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "08cb0f61a580e693ec23c099b01f9064cf1f86f522339afee1af956cb7567600",
+      "sha256": "bc297933b5156c55542a146e1493d23484f751f2782e69d206ede1a1a654f0c5",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "4fbe605e62311de4c12c66e96b8af143cde80a791df1e60d4491d2852b2d08f3",
+      "sha256": "571bbbf4e6440af2c4499b699b70198e71cdd5b2ee5a4970955caf96351da97f",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -721,13 +721,14 @@
     "provider:mickey: unknown",
     "provider:mojie: restricted",
     "provider:naiyun: unknown",
-    "provider:nanmin: reachable → unknown",
     "provider:nanmin: unknown",
     "provider:nyanss: restricted",
     "provider:proxyvip: restricted",
     "provider:qlgq: restricted",
     "provider:shanhai: http_error",
     "provider:shengfeng: unknown",
+    "provider:sockboom: reachable → unknown",
+    "provider:sockboom: unknown",
     "provider:synapse: unknown",
     "provider:tag: restricted",
     "provider:tly: unknown",
@@ -772,5 +773,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "de6b4ce14c9755075215e993bc77f5f0ba15f212f112be99df7434c204f13556"
+  "fingerprint": "f8e11f0af1c68b931d8707a18f112881d5cf056142d9ee01bc0ca196ecc533de"
 }
