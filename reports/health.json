@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T16:59:26+08:00",
+  "checked_at": "2026-12-22T16:58:53+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "bc297933b5156c55542a146e1493d23484f751f2782e69d206ede1a1a654f0c5",
+      "sha256": "1cf8a37f883c449fe383dfd050b4a48417c23d029395fdcd9815c93afd90f5b2",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "571bbbf4e6440af2c4499b699b70198e71cdd5b2ee5a4970955caf96351da97f",
+      "sha256": "136c293c0940895d4e5d69a5191b443df1181cc5a8c982c5ee4a5c7d671b071d",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -727,7 +727,6 @@
     "provider:qlgq: restricted",
     "provider:shanhai: http_error",
     "provider:shengfeng: unknown",
-    "provider:sockboom: reachable → unknown",
     "provider:sockboom: unknown",
     "provider:synapse: unknown",
     "provider:tag: restricted",
@@ -773,5 +772,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "f8e11f0af1c68b931d8707a18f112881d5cf056142d9ee01bc0ca196ecc533de"
+  "fingerprint": "9775609464c79fe6797a49db5e45e1a2ad197b0c27fabd7eb4dcd178f2910b46"
 }
