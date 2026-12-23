@@ -2,7 +2,7 @@
 
 # 入口与来源巡检
 
-最近运行：2026-12-22T16:58:53+08:00（北京时间）
+最近运行：2026-12-23T16:50:42+08:00（北京时间）
 
 检查位置：本机或 GitHub Actions 执行环境；不代表中国内地各运营商访问结果，也不代表节点可用性。403/429归类为访问限制，DNS/超时归类为未知，不自动认定跑路。首次运行只建立来源内容基线。
 
@@ -53,11 +53,11 @@
 | provider:jiasula | entry | reachable | 200 |
 | provider:jifeng | entry | reachable | 200 |
 | provider:jiguang | entry | reachable | 200 |
-| provider:jike | entry | unknown | — |
+| provider:jike | entry | reachable | 200 |
 | provider:jms | entry | reachable | 200 |
 | provider:kelecloud | entry | unknown | — |
 | provider:kuailexingqiu | entry | unknown | — |
-| provider:kycloud | entry | restricted | 403 |
+| provider:kycloud | entry | http_error | 520 |
 | provider:laomao | entry | reachable | 200 |
 | provider:lemao | entry | reachable | 200 |
 | provider:liangxin | entry | reachable | 200 |
@@ -88,7 +88,7 @@
 | provider:tag | entry | restricted | 403 |
 | provider:taishan | entry | reachable | 200 |
 | provider:tly | entry | unknown | — |
-| provider:tutuyun | entry | reachable | 200 |
+| provider:tutuyun | entry | unknown | — |
 | provider:wandayun | entry | reachable | 200 |
 | provider:wgetcloud | entry | unknown | — |
 | provider:xqc | entry | unknown | — |
@@ -126,10 +126,11 @@
 - provider:goutou: unknown
 - provider:inets: restricted
 - provider:jetfast: unknown
-- provider:jike: unknown
+- provider:jike: unknown → reachable
 - provider:kelecloud: unknown
 - provider:kuailexingqiu: unknown
-- provider:kycloud: restricted
+- provider:kycloud: http_error
+- provider:kycloud: restricted → http_error
 - provider:liulian: unknown
 - provider:maoxiong: restricted
 - provider:mickey: unknown
@@ -145,6 +146,8 @@
 - provider:synapse: unknown
 - provider:tag: restricted
 - provider:tly: unknown
+- provider:tutuyun: reachable → unknown
+- provider:tutuyun: unknown
 - provider:wgetcloud: unknown
 - provider:xqc: unknown
 - provider:yifen: restricted
