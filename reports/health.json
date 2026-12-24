@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T16:50:42+08:00",
+  "checked_at": "2026-12-24T16:54:46+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -153,7 +153,7 @@
       "url": "https://daniu.e300daniu.top/",
       "kind": "entry",
       "status": "unknown",
-      "error_type": "gaierror"
+      "error_type": "URLError"
     },
     {
       "id": "provider:daxun",
@@ -320,8 +320,8 @@
       "id": "provider:jike",
       "url": "https://board.jike99.xyz/",
       "kind": "entry",
-      "status": "reachable",
-      "http_code": 200
+      "status": "unknown",
+      "error_type": "ValueError"
     },
     {
       "id": "provider:jms",
@@ -348,8 +348,8 @@
       "id": "provider:kycloud",
       "url": "https://my.ihcloud.cc",
       "kind": "entry",
-      "status": "http_error",
-      "http_code": 520
+      "status": "restricted",
+      "http_code": 403
     },
     {
       "id": "provider:laomao",
@@ -509,8 +509,8 @@
       "id": "provider:sockboom",
       "url": "https://sockboom.love/",
       "kind": "entry",
-      "status": "unknown",
-      "error_type": "ValueError"
+      "status": "reachable",
+      "http_code": 200
     },
     {
       "id": "provider:speedy",
@@ -565,8 +565,8 @@
       "id": "provider:tutuyun",
       "url": "https://www.tutuyun.uk/",
       "kind": "entry",
-      "status": "unknown",
-      "error_type": "RemoteDisconnected"
+      "status": "reachable",
+      "http_code": 200
     },
     {
       "id": "provider:wandayun",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "0da97e0592183c9b6c12f0ea3db5c2e14aad310d8eacef613fbe34b7dc259d1d",
+      "sha256": "caf12b75379261db21274315cccc39f5984e9903d8d836028e4a959e2ba7b2bf",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "5bc4f42211176c94f3c68d21fc5db4c357aa0804c173904d144d701e6ed65e99",
+      "sha256": "6693272e23f46d09b6723b3e078e6afdd358931e93f69dc9adca62bee6b6eb6e",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -712,11 +712,12 @@
     "provider:goutou: unknown",
     "provider:inets: restricted",
     "provider:jetfast: unknown",
-    "provider:jike: unknown → reachable",
+    "provider:jike: reachable → unknown",
+    "provider:jike: unknown",
     "provider:kelecloud: unknown",
     "provider:kuailexingqiu: unknown",
-    "provider:kycloud: http_error",
-    "provider:kycloud: restricted → http_error",
+    "provider:kycloud: http_error → restricted",
+    "provider:kycloud: restricted",
     "provider:liulian: unknown",
     "provider:maoxiong: restricted",
     "provider:mickey: unknown",
@@ -728,12 +729,11 @@
     "provider:qlgq: restricted",
     "provider:shanhai: http_error",
     "provider:shengfeng: unknown",
-    "provider:sockboom: unknown",
+    "provider:sockboom: unknown → reachable",
     "provider:synapse: unknown",
     "provider:tag: restricted",
     "provider:tly: unknown",
-    "provider:tutuyun: reachable → unknown",
-    "provider:tutuyun: unknown",
+    "provider:tutuyun: unknown → reachable",
     "provider:wgetcloud: unknown",
     "provider:xqc: unknown",
     "provider:yifen: restricted",
@@ -775,5 +775,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "bfdc2fe6acb2dae1cc71bf08198222581ed5f283e8d56bbe1c3ad1a9baeba3dc"
+  "fingerprint": "87ef12f571ef48631e84ec1b18a4af0ecc09818b8e6ba9a18edc7cbbdd7ddfb5"
 }
