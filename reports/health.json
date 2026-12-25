@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T16:54:46+08:00",
+  "checked_at": "2026-12-25T17:04:17+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -474,15 +474,15 @@
       "id": "provider:proxyvip",
       "url": "https://www.proxyvip.xyz/",
       "kind": "entry",
-      "status": "restricted",
-      "http_code": 403
+      "status": "unknown",
+      "error_type": "gaierror"
     },
     {
       "id": "provider:qlgq",
       "url": "https://www.qlgq.top/",
       "kind": "entry",
-      "status": "restricted",
-      "http_code": 403
+      "status": "unknown",
+      "error_type": "gaierror"
     },
     {
       "id": "provider:shandiangou",
@@ -509,8 +509,8 @@
       "id": "provider:sockboom",
       "url": "https://sockboom.love/",
       "kind": "entry",
-      "status": "reachable",
-      "http_code": 200
+      "status": "unknown",
+      "error_type": "ValueError"
     },
     {
       "id": "provider:speedy",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "caf12b75379261db21274315cccc39f5984e9903d8d836028e4a959e2ba7b2bf",
+      "sha256": "251989ab406aba89cc9a5385798eb28210bf604aa9518ba9f013628156ac7866",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "6693272e23f46d09b6723b3e078e6afdd358931e93f69dc9adca62bee6b6eb6e",
+      "sha256": "59ffade052335987f435395a1e7fdb9505f46b1162034df44b293d48015835d9",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -687,10 +687,8 @@
       "id": "source:dageyun-screenshot",
       "url": "https://raw.githubusercontent.com/luluarthub/airport-guide/main/docs/evidence/dageyun-20261013.md",
       "kind": "source",
-      "status": "reachable",
-      "http_code": 200,
-      "sha256": "67f8bcf0340b29015633a7cebd43759298a7a768d2c49347d3055dc6461f7b4e",
-      "baseline_sha256": "67f8bcf0340b29015633a7cebd43759298a7a768d2c49347d3055dc6461f7b4e"
+      "status": "http_error",
+      "http_code": 503
     }
   ],
   "attention": [
@@ -712,11 +710,9 @@
     "provider:goutou: unknown",
     "provider:inets: restricted",
     "provider:jetfast: unknown",
-    "provider:jike: reachable → unknown",
     "provider:jike: unknown",
     "provider:kelecloud: unknown",
     "provider:kuailexingqiu: unknown",
-    "provider:kycloud: http_error → restricted",
     "provider:kycloud: restricted",
     "provider:liulian: unknown",
     "provider:maoxiong: restricted",
@@ -725,19 +721,23 @@
     "provider:naiyun: unknown",
     "provider:nanmin: unknown",
     "provider:nyanss: restricted",
-    "provider:proxyvip: restricted",
-    "provider:qlgq: restricted",
+    "provider:proxyvip: restricted → unknown",
+    "provider:proxyvip: unknown",
+    "provider:qlgq: restricted → unknown",
+    "provider:qlgq: unknown",
     "provider:shanhai: http_error",
     "provider:shengfeng: unknown",
-    "provider:sockboom: unknown → reachable",
+    "provider:sockboom: reachable → unknown",
+    "provider:sockboom: unknown",
     "provider:synapse: unknown",
     "provider:tag: restricted",
     "provider:tly: unknown",
-    "provider:tutuyun: unknown → reachable",
     "provider:wgetcloud: unknown",
     "provider:xqc: unknown",
     "provider:yifen: restricted",
     "provider:yiyuan: restricted",
+    "source:dageyun-screenshot: http_error",
+    "source:dageyun-screenshot: reachable → http_error",
     "source:hwanz-paid: 来源正文变化，需复核",
     "source:jms-official: 来源正文变化，需复核",
     "source:panda: 来源正文变化，需复核"
@@ -775,5 +775,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "87ef12f571ef48631e84ec1b18a4af0ecc09818b8e6ba9a18edc7cbbdd7ddfb5"
+  "fingerprint": "fa9f440c4103c4cf97bc04b43070bca8d96da39703a80046f520494ef795bc48"
 }
