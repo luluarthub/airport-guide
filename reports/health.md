@@ -1,6 +1,6 @@
 # 入口与来源巡检
 
-最近运行：2026-12-25T17:04:17+08:00（北京时间）
+最近运行：2026-12-26T16:42:56+08:00（北京时间）
 
 检查位置：本机或 GitHub Actions 执行环境；不代表中国内地各运营商访问结果，也不代表节点可用性。403/429归类为访问限制，DNS/超时归类为未知，不自动认定跑路。首次运行只建立来源内容基线。
 
@@ -24,7 +24,7 @@
 | provider:caihong | entry | unknown | — |
 | provider:cd520 | entry | unknown | — |
 | provider:china-international | entry | unknown | — |
-| provider:ciyy | entry | restricted | 403 |
+| provider:ciyy | entry | unknown | — |
 | provider:cocolink | entry | unknown | — |
 | provider:dageyun | entry | reachable | 200 |
 | provider:daniu | entry | unknown | — |
@@ -73,12 +73,12 @@
 | provider:ofonet | entry | reachable | 200 |
 | provider:onesy | entry | reachable | 200 |
 | provider:peiqian | entry | reachable | 200 |
-| provider:proxyvip | entry | unknown | — |
-| provider:qlgq | entry | unknown | — |
+| provider:proxyvip | entry | reachable | 200 |
+| provider:qlgq | entry | reachable | 200 |
 | provider:shandiangou | entry | reachable | 200 |
 | provider:shanhai | entry | http_error | 503 |
 | provider:shengfeng | entry | unknown | — |
-| provider:sockboom | entry | unknown | — |
+| provider:sockboom | entry | reachable | 200 |
 | provider:speedy | entry | reachable | 200 |
 | provider:ssrsub | entry | reachable | 200 |
 | provider:suyun | entry | reachable | 200 |
@@ -102,7 +102,7 @@
 | source:hwanz-free | source | reachable | 200 |
 | source:jms-official | source | reachable | 200 |
 | source:dageyun-entry | source | reachable | 200 |
-| source:dageyun-screenshot | source | http_error | 503 |
+| source:dageyun-screenshot | source | reachable | 200 |
 
 ## 需关注
 
@@ -115,7 +115,8 @@
 - provider:caihong: unknown
 - provider:cd520: unknown
 - provider:china-international: unknown
-- provider:ciyy: restricted
+- provider:ciyy: restricted → unknown
+- provider:ciyy: unknown
 - provider:cocolink: unknown
 - provider:daniu: unknown
 - provider:dengta: restricted
@@ -135,14 +136,11 @@
 - provider:naiyun: unknown
 - provider:nanmin: unknown
 - provider:nyanss: restricted
-- provider:proxyvip: restricted → unknown
-- provider:proxyvip: unknown
-- provider:qlgq: restricted → unknown
-- provider:qlgq: unknown
+- provider:proxyvip: unknown → reachable
+- provider:qlgq: unknown → reachable
 - provider:shanhai: http_error
 - provider:shengfeng: unknown
-- provider:sockboom: reachable → unknown
-- provider:sockboom: unknown
+- provider:sockboom: unknown → reachable
 - provider:synapse: unknown
 - provider:tag: restricted
 - provider:tly: unknown
@@ -150,8 +148,7 @@
 - provider:xqc: unknown
 - provider:yifen: restricted
 - provider:yiyuan: restricted
-- source:dageyun-screenshot: http_error
-- source:dageyun-screenshot: reachable → http_error
+- source:dageyun-screenshot: http_error → reachable
 - source:hwanz-paid: 来源正文变化，需复核
 - source:jms-official: 来源正文变化，需复核
 - source:panda: 来源正文变化，需复核
