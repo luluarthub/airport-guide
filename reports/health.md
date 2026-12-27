@@ -1,6 +1,6 @@
 # 入口与来源巡检
 
-最近运行：2026-12-26T16:42:56+08:00（北京时间）
+最近运行：2026-12-27T16:53:57+08:00（北京时间）
 
 检查位置：本机或 GitHub Actions 执行环境；不代表中国内地各运营商访问结果，也不代表节点可用性。403/429归类为访问限制，DNS/超时归类为未知，不自动认定跑路。首次运行只建立来源内容基线。
 
@@ -78,7 +78,7 @@
 | provider:shandiangou | entry | reachable | 200 |
 | provider:shanhai | entry | http_error | 503 |
 | provider:shengfeng | entry | unknown | — |
-| provider:sockboom | entry | reachable | 200 |
+| provider:sockboom | entry | unknown | — |
 | provider:speedy | entry | reachable | 200 |
 | provider:ssrsub | entry | reachable | 200 |
 | provider:suyun | entry | reachable | 200 |
@@ -115,7 +115,6 @@
 - provider:caihong: unknown
 - provider:cd520: unknown
 - provider:china-international: unknown
-- provider:ciyy: restricted → unknown
 - provider:ciyy: unknown
 - provider:cocolink: unknown
 - provider:daniu: unknown
@@ -136,11 +135,10 @@
 - provider:naiyun: unknown
 - provider:nanmin: unknown
 - provider:nyanss: restricted
-- provider:proxyvip: unknown → reachable
-- provider:qlgq: unknown → reachable
 - provider:shanhai: http_error
 - provider:shengfeng: unknown
-- provider:sockboom: unknown → reachable
+- provider:sockboom: reachable → unknown
+- provider:sockboom: unknown
 - provider:synapse: unknown
 - provider:tag: restricted
 - provider:tly: unknown
@@ -148,7 +146,6 @@
 - provider:xqc: unknown
 - provider:yifen: restricted
 - provider:yiyuan: restricted
-- source:dageyun-screenshot: http_error → reachable
 - source:hwanz-paid: 来源正文变化，需复核
 - source:jms-official: 来源正文变化，需复核
 - source:panda: 来源正文变化，需复核

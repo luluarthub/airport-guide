@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T16:42:56+08:00",
+  "checked_at": "2026-12-27T16:53:57+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -509,8 +509,8 @@
       "id": "provider:sockboom",
       "url": "https://sockboom.love/",
       "kind": "entry",
-      "status": "reachable",
-      "http_code": 200
+      "status": "unknown",
+      "error_type": "ValueError"
     },
     {
       "id": "provider:speedy",
@@ -644,7 +644,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "b7e48022fd2b81142bf413d181682e4d9b5385ff0805c56934f9a00a3887a8b1",
+      "sha256": "6a29b19f1a0406392c90010ee2f06d213b834a72e2f0c83459cc30a9669b21b6",
       "baseline_sha256": "b6f116c75a9d6dcc00e9425effb609f081bb49561ff61ce26eabe6e7a7fc173d"
     },
     {
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "4c22b239a976f4ef9f916b4fb2f425ff02f0b85088383a0a86f827966ac4a11c",
+      "sha256": "efb4c34bcf01e1c1298dcc19ab1de5512971ff9c3d204b1f7dc38cac8e316d79",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "56f9e1e8db9f09989197337f5cc519fa0f3a1a098cb0242f0420ba4ae10cfdb0",
+      "sha256": "b3b1e70f95e8bb161410032e82255cd609cac3e6ecc6dbc5bd997c1f8809c8a8",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -703,7 +703,6 @@
     "provider:caihong: unknown",
     "provider:cd520: unknown",
     "provider:china-international: unknown",
-    "provider:ciyy: restricted → unknown",
     "provider:ciyy: unknown",
     "provider:cocolink: unknown",
     "provider:daniu: unknown",
@@ -724,11 +723,10 @@
     "provider:naiyun: unknown",
     "provider:nanmin: unknown",
     "provider:nyanss: restricted",
-    "provider:proxyvip: unknown → reachable",
-    "provider:qlgq: unknown → reachable",
     "provider:shanhai: http_error",
     "provider:shengfeng: unknown",
-    "provider:sockboom: unknown → reachable",
+    "provider:sockboom: reachable → unknown",
+    "provider:sockboom: unknown",
     "provider:synapse: unknown",
     "provider:tag: restricted",
     "provider:tly: unknown",
@@ -736,7 +734,6 @@
     "provider:xqc: unknown",
     "provider:yifen: restricted",
     "provider:yiyuan: restricted",
-    "source:dageyun-screenshot: http_error → reachable",
     "source:hwanz-paid: 来源正文变化，需复核",
     "source:jms-official: 来源正文变化，需复核",
     "source:panda: 来源正文变化，需复核"
@@ -774,5 +771,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "27a96cea3ba0a478e07bf85fd70a38d5ae37e8435b7d847770c52ffb030b4de3"
+  "fingerprint": "af4a9c8678f4e9ae0fe5c91bfd485d6f3f250bbc5fd6031655331b53bf242649"
 }
