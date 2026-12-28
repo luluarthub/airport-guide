@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T16:53:57+08:00",
+  "checked_at": "2026-12-28T17:52:13+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -132,7 +132,7 @@
       "url": "https://ciyy.one/",
       "kind": "entry",
       "status": "unknown",
-      "error_type": "URLError"
+      "error_type": "RemoteDisconnected"
     },
     {
       "id": "provider:cocolink",
@@ -426,7 +426,7 @@
       "url": "https://nanmin.xyz/",
       "kind": "entry",
       "status": "unknown",
-      "error_type": "gaierror"
+      "error_type": "URLError"
     },
     {
       "id": "provider:nfsq",
@@ -510,7 +510,7 @@
       "url": "https://sockboom.love/",
       "kind": "entry",
       "status": "unknown",
-      "error_type": "ValueError"
+      "error_type": "URLError"
     },
     {
       "id": "provider:speedy",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "efb4c34bcf01e1c1298dcc19ab1de5512971ff9c3d204b1f7dc38cac8e316d79",
+      "sha256": "a0520806d831b83c1e6e1cefc20bf4663c9deca3ee30249fd4f3e607aa321537",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "b3b1e70f95e8bb161410032e82255cd609cac3e6ecc6dbc5bd997c1f8809c8a8",
+      "sha256": "72ecc2659b8769cb2717ac3cb48697c09656b26a529026dab99af62b12fa39ed",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -725,7 +725,6 @@
     "provider:nyanss: restricted",
     "provider:shanhai: http_error",
     "provider:shengfeng: unknown",
-    "provider:sockboom: reachable → unknown",
     "provider:sockboom: unknown",
     "provider:synapse: unknown",
     "provider:tag: restricted",
@@ -771,5 +770,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "af4a9c8678f4e9ae0fe5c91bfd485d6f3f250bbc5fd6031655331b53bf242649"
+  "fingerprint": "4d13dd80440f76b83c1cec348951020c778ed09499c9ebc8d6fd5ee901c7b542"
 }

@@ -1,6 +1,6 @@
 # 入口与来源巡检
 
-最近运行：2026-12-27T16:53:57+08:00（北京时间）
+最近运行：2026-12-28T17:52:13+08:00（北京时间）
 
 检查位置：本机或 GitHub Actions 执行环境；不代表中国内地各运营商访问结果，也不代表节点可用性。403/429归类为访问限制，DNS/超时归类为未知，不自动认定跑路。首次运行只建立来源内容基线。
 
@@ -137,7 +137,6 @@
 - provider:nyanss: restricted
 - provider:shanhai: http_error
 - provider:shengfeng: unknown
-- provider:sockboom: reachable → unknown
 - provider:sockboom: unknown
 - provider:synapse: unknown
 - provider:tag: restricted
