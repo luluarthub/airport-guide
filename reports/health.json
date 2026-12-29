@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T17:52:13+08:00",
+  "checked_at": "2026-12-29T17:40:16+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -132,7 +132,7 @@
       "url": "https://ciyy.one/",
       "kind": "entry",
       "status": "unknown",
-      "error_type": "RemoteDisconnected"
+      "error_type": "URLError"
     },
     {
       "id": "provider:cocolink",
@@ -510,7 +510,7 @@
       "url": "https://sockboom.love/",
       "kind": "entry",
       "status": "unknown",
-      "error_type": "URLError"
+      "error_type": "ValueError"
     },
     {
       "id": "provider:speedy",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "a0520806d831b83c1e6e1cefc20bf4663c9deca3ee30249fd4f3e607aa321537",
+      "sha256": "fd1c6c54adb5649d6e3440045a45af4a3debbc92cf839b0c64a0a7eef0431b18",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "72ecc2659b8769cb2717ac3cb48697c09656b26a529026dab99af62b12fa39ed",
+      "sha256": "0af00a090ccea32bc75efce29498c7b3ac6699bfec0d46ebda127ab225281802",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
