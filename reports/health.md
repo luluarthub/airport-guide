@@ -1,6 +1,6 @@
 # 入口与来源巡检
 
-最近运行：2026-12-29T17:40:16+08:00（北京时间）
+最近运行：2026-12-30T17:23:45+08:00（北京时间）
 
 检查位置：本机或 GitHub Actions 执行环境；不代表中国内地各运营商访问结果，也不代表节点可用性。403/429归类为访问限制，DNS/超时归类为未知，不自动认定跑路。首次运行只建立来源内容基线。
 
@@ -29,7 +29,7 @@
 | provider:dageyun | entry | reachable | 200 |
 | provider:daniu | entry | unknown | — |
 | provider:daxun | entry | reachable | 200 |
-| provider:dengta | entry | restricted | 403 |
+| provider:dengta | entry | reachable | 200 |
 | provider:doucat | entry | reachable | 200 |
 | provider:edcloud | entry | reachable | 200 |
 | provider:eix | entry | reachable | 200 |
@@ -69,7 +69,7 @@
 | provider:nanmin | entry | unknown | — |
 | provider:nfsq | entry | reachable | 200 |
 | provider:nianyun | entry | reachable | 200 |
-| provider:nyanss | entry | restricted | 403 |
+| provider:nyanss | entry | unknown | — |
 | provider:ofonet | entry | reachable | 200 |
 | provider:onesy | entry | reachable | 200 |
 | provider:peiqian | entry | reachable | 200 |
@@ -118,7 +118,7 @@
 - provider:ciyy: unknown
 - provider:cocolink: unknown
 - provider:daniu: unknown
-- provider:dengta: restricted
+- provider:dengta: restricted → reachable
 - provider:free-airport: restricted
 - provider:fwcloud: restricted
 - provider:goutou: unknown
@@ -134,7 +134,8 @@
 - provider:mojie: restricted
 - provider:naiyun: unknown
 - provider:nanmin: unknown
-- provider:nyanss: restricted
+- provider:nyanss: restricted → unknown
+- provider:nyanss: unknown
 - provider:shanhai: http_error
 - provider:shengfeng: unknown
 - provider:sockboom: unknown
