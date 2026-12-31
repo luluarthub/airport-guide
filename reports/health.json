@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T17:23:45+08:00",
+  "checked_at": "2026-12-31T17:29:38+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -132,7 +132,7 @@
       "url": "https://ciyy.one/",
       "kind": "entry",
       "status": "unknown",
-      "error_type": "RemoteDisconnected"
+      "error_type": "URLError"
     },
     {
       "id": "provider:cocolink",
@@ -653,7 +653,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "fd1c6c54adb5649d6e3440045a45af4a3debbc92cf839b0c64a0a7eef0431b18",
+      "sha256": "ff5083a3364faf6c8fac6eb4ce8c0e3d856fc7b5c9c58ff2a70a469254806cd7",
       "baseline_sha256": "e28e3458197943dbe295a13bf1451dac522b72b5099420b08bcf8d2cd042cfec"
     },
     {
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "867cb03f5544118be61f4c380a4e52de2a1f08995b69ab1991f5edff4c3b3dd0",
+      "sha256": "6af1161b5c0ad8ce7dfc6c82a37afa3beb9b573e082efc8dfd0d2c5e9a6b75a1",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
@@ -706,7 +706,6 @@
     "provider:ciyy: unknown",
     "provider:cocolink: unknown",
     "provider:daniu: unknown",
-    "provider:dengta: restricted → reachable",
     "provider:free-airport: restricted",
     "provider:fwcloud: restricted",
     "provider:goutou: unknown",
@@ -722,7 +721,6 @@
     "provider:mojie: restricted",
     "provider:naiyun: unknown",
     "provider:nanmin: unknown",
-    "provider:nyanss: restricted → unknown",
     "provider:nyanss: unknown",
     "provider:shanhai: http_error",
     "provider:shengfeng: unknown",
@@ -771,5 +769,5 @@
     "yiyuan",
     "youtu"
   ],
-  "fingerprint": "5e567860c65b9a52f6e9f8f47b7893364a134d884ded1eee527a49d43078e705"
+  "fingerprint": "8239a6256fbe73aa363549104bed247870cfe80347d1eea3af5ec91c8074af5b"
 }
