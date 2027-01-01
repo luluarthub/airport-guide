@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T17:29:38+08:00",
+  "checked_at": "2027-01-01T17:50:44+08:00",
   "checks": [
     {
       "id": "provider:365vpn",
@@ -321,7 +321,7 @@
       "url": "https://board.jike99.xyz/",
       "kind": "entry",
       "status": "unknown",
-      "error_type": "URLError"
+      "error_type": "ValueError"
     },
     {
       "id": "provider:jms",
@@ -510,7 +510,7 @@
       "url": "https://sockboom.love/",
       "kind": "entry",
       "status": "unknown",
-      "error_type": "URLError"
+      "error_type": "ValueError"
     },
     {
       "id": "provider:speedy",
@@ -671,7 +671,7 @@
       "kind": "source",
       "status": "reachable",
       "http_code": 200,
-      "sha256": "6af1161b5c0ad8ce7dfc6c82a37afa3beb9b573e082efc8dfd0d2c5e9a6b75a1",
+      "sha256": "7eb69727b72f33ea3b3232d7f6cb7b51243d47a16a0802fde4e646dfff28220c",
       "baseline_sha256": "b00e54c52e276bcb099e48a07431a2e3d73956d7a1c2fefcaeff53288de25068"
     },
     {
